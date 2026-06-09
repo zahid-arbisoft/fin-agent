@@ -1,3 +1,4 @@
 [submodule "external/langgraph"]
 	path = external/langgraph
 	url = https://github.com/langchain-ai/langgraph.git
+	shallow = true
