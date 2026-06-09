@@ -1,0 +1,14 @@
+{
+  "name": "fin-agent",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AI Personal Finance Manager — monorepo root (JS/TS workspaces).",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "//": "Frontend tooling (Next.js, turbo) is added in Phase 1; see doc/plan/frontend/plan.md"
+  }
+}
